@@ -19,7 +19,7 @@
 4. Po publikacji sprawdź stronę główną, wszystkie kalkulatory i linki w stopce.
 
 ## Ważne przed publicznym uruchomieniem
-- W `polityka-prywatnosci.html` i `regulamin.html` uzupełnij prawdziwy adres usługodawcy. Nie publikuj placeholdera `[UZUPEŁNIJ ...]`. Art. 5 ustawy o świadczeniu usług drogą elektroniczną wymaga podania przez osobę fizyczną m.in. miejsca zamieszkania i adresu.
+- Adres usługodawcy został wpisany w `polityka-prywatnosci.html` i `regulamin.html`: ul. Szczepińska 26, 53-655 Wrocław. Przed publikacją upewnij się, że świadomie chcesz udostępnić ten adres publicznie.
 - Dokumenty opisują aktualny stan kodu: brak kont, formularzy, newslettera i Google Analytics. Skrypt AdSense jest obecny na wszystkich podstronach, ale samo jego dodanie nie oznacza zatwierdzenia witryny ani aktywnej emisji reklam. Dane wpisywane do kalkulatorów są przetwarzane w przeglądarce.
 - Strona używa Google Fonts z zewnętrznych serwerów Google; polityka prywatności informuje o tym połączeniu.
 - Pojedynczy skrypt AdSense jest już dodany do sekcji <head> na każdej podstronie HTML. Puste sloty reklamowe nie są jeszcze przypisane do konkretnych jednostek reklamowych. Auto ads można skonfigurować w panelu AdSense po dodaniu i zatwierdzeniu witryny.
