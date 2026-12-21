@@ -4,7 +4,7 @@
 - Stronę główną z wyszukiwaniem kalkulatorów.
 - 9 osobnych podstron narzędziowych, w tym kalkulator IB MYP z dwoma trybami.
 - Responsywny wygląd na telefonach i komputerach.
-- Przygotowane miejsca reklamowe (placeholdery) oraz skrypt Google AdSense w sekcji <head> wszystkich podstron HTML.
+- Skrypt Google AdSense w sekcji <head> wszystkich podstron HTML; rozmieszczeniem reklam zarządza Auto ads po włączeniu tej funkcji w panelu AdSense.
 - Politykę prywatności i regulamin.
 
 ## Uruchomienie lokalne
@@ -22,7 +22,7 @@
 - Adres usługodawcy został wpisany w `polityka-prywatnosci.html` i `regulamin.html`: ul. Szczepińska 26, 53-655 Wrocław. Przed publikacją upewnij się, że świadomie chcesz udostępnić ten adres publicznie.
 - Dokumenty opisują aktualny stan kodu: brak kont, formularzy, newslettera i Google Analytics. Skrypt AdSense jest obecny na wszystkich podstronach, ale samo jego dodanie nie oznacza zatwierdzenia witryny ani aktywnej emisji reklam. Dane wpisywane do kalkulatorów są przetwarzane w przeglądarce.
 - Strona używa Google Fonts z zewnętrznych serwerów Google; polityka prywatności informuje o tym połączeniu.
-- Pojedynczy skrypt AdSense jest już dodany do sekcji <head> na każdej podstronie HTML. Puste sloty reklamowe nie są jeszcze przypisane do konkretnych jednostek reklamowych. Auto ads można skonfigurować w panelu AdSense po dodaniu i zatwierdzeniu witryny.
+- Pojedynczy skrypt AdSense jest dodany do sekcji <head> każdej podstrony HTML. Usunięto ręczne placeholdery reklamowe; po zatwierdzeniu witryny rozmieszczeniem reklam może zarządzać funkcja Auto ads w panelu AdSense.
 - W katalogu głównym znajduje się `ads.txt` z wpisem dla podanego identyfikatora wydawcy. Po wdrożeniu sprawdź go pod adresem `https://policzmito.netlify.app/ads.txt`.
 - Przed wyświetlaniem reklam spersonalizowanych w EOG, Wielkiej Brytanii i Szwajcarii Google wymaga CMP certyfikowanej przez Google i zintegrowanej z IAB TCF. Szczegóły: https://support.google.com/adsense/answer/13554116?hl=pl
 - Ponieważ serwis jest używany także przez nastolatków, przed aktywacją reklam sprawdź ustawienia ochrony małoletnich i zasady Google dotyczące reklam kierowanych do osób niepełnoletnich. Nie zakładaj, że zwykły baner cookies rozwiązuje wszystkie te kwestie.
