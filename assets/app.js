@@ -63,3 +63,10 @@
     toolRoot.innerHTML=`<div class="panel"><h2>Zaplanuj naukę</h2><div class="field-grid">${inputField('Liczba tematów','topics','8')}${inputField('Minuty na jeden temat','minutes','25')}${inputField('Minuty przerwy po każdym temacie','breaks','5')}${inputField('Ile minut możesz uczyć się dziennie?','daily','90')}</div><div id="study-result"></div></div>`;
     const calc=()=>{const t=number($('#topics').value),m=number($('#minutes').value),b=number($('#breaks').value),d=number($('#daily').value);if(![t,m,b,d].every(Number.isFinite)||t<0||m<0||b<0||d<=0){$('#study-result').innerHTML='<div class="notice">Podaj nieujemną liczbę tematów i czasów. Dzienny czas nauki musi być większy od zera.</div>';return;}const study=t*m,total=study+Math.max(0,t-1)*b,days=Math.ceil(total/d);$('#study-result').innerHTML=resultBox('Łączny czas',`${fmt(Math.floor(total/60))} godz. ${fmt(total%60)} min`,`Przy takim tempie zakończysz naukę w około ${days} ${days===1?'dzień':'dni'}.`,[['Czas samej nauki',`${fmt(Math.floor(study/60))} godz. ${fmt(study%60)} min`],['Czas przerw',`${fmt(Math.floor(Math.max(0,t-1)*b/60))} godz. ${fmt(Math.max(0,t-1)*b%60)} min`],['Dzienny limit',fmt(d)+' min']], 'success');};$$('input',toolRoot).forEach(i=>i.addEventListener('input',calc));calc();
   }
+
+  const renderers={average:()=>renderAverage(false),weighted:()=>renderAverage(true),percent:renderPercent,testgrade:renderTestGrade,myp:renderMYP,admission:renderAdmission,finalgrade:renderFinalGrade,fractions:renderFractions,studytime:renderStudyTime};
+  if(toolRoot&&renderers[tool])renderers[tool]();
+
+  const search=$('#tool-search');if(search){search.addEventListener('input',()=>{const q=search.value.toLocaleLowerCase('pl');let shown=0;$$('.tool-card').forEach(card=>{const ok=card.textContent.toLocaleLowerCase('pl').includes(q);card.classList.toggle('hidden',!ok);if(ok)shown++;});const empty=$('#empty-search');if(empty)empty.classList.toggle('hidden',shown!==0);});}
+  const year=$('#year');if(year)year.textContent=new Date().getFullYear();
+})();
