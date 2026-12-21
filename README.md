@@ -1,46 +1,36 @@
-# PoliczTo — uruchomienie i publikacja
+# PoliczMiTo — uruchomienie i publikacja
 
 ## Co zawiera projekt
-- Strona główna z wyszukiwaniem kalkulatorów.
-- 9 osobnych podstron narzędziowych.
-- Kalkulator IB MYP w dwóch trybach: pojedyncze wyniki dla kryteriów A–D lub gotowe średnie.
+- Stronę główną z wyszukiwaniem kalkulatorów.
+- 9 osobnych podstron narzędziowych, w tym kalkulator IB MYP z dwoma trybami.
 - Responsywny wygląd na telefonach i komputerach.
-- Miejsca na reklamy jako placeholdery (reklamy nie są jeszcze aktywne).
+- Puste miejsca reklamowe (placeholdery); reklamy nie są aktywne.
+- Politykę prywatności i regulamin.
 
-## Uruchomienie na komputerze
+## Uruchomienie lokalne
 1. Rozpakuj ZIP.
 2. Otwórz `index.html` w przeglądarce.
-3. Nie trzeba instalować Node.js, npm ani żadnych bibliotek.
+3. Nie trzeba instalować Node.js, npm ani bibliotek.
 
-Możesz też uruchomić prosty serwer lokalny z folderu projektu poleceniem `python -m http.server 8000`, a następnie wejść na `http://localhost:8000`.
+## Publikacja na Netlify
+1. Zaloguj się do Netlify.
+2. Utwórz nową stronę i wgraj zawartość tego folderu (nie sam ZIP jako pojedynczy plik).
+3. Adres projektu ustawiony w plikach to `https://policzmito.netlify.app`.
+4. Po publikacji sprawdź stronę główną, wszystkie kalkulatory i linki w stopce.
 
-## Publikacja za darmo
-Możesz wgrać cały folder do repozytorium GitHub i włączyć GitHub Pages (Settings → Pages → Deploy from a branch → main / root). Alternatywnie użyj Cloudflare Pages. Nie zmieniaj struktury folderów: pliki HTML muszą pozostać obok katalogu `assets`.
+## Ważne przed publicznym uruchomieniem
+- W `polityka-prywatnosci.html` i `regulamin.html` uzupełnij prawdziwy adres usługodawcy. Nie publikuj placeholdera `[UZUPEŁNIJ ...]`. Art. 5 ustawy o świadczeniu usług drogą elektroniczną wymaga podania przez osobę fizyczną m.in. miejsca zamieszkania i adresu.
+- Dokumenty opisują aktualny stan kodu: brak kont, formularzy, newslettera, Google Analytics i aktywnego AdSense. Dane wpisywane do kalkulatorów są przetwarzane w przeglądarce.
+- Strona używa Google Fonts z zewnętrznych serwerów Google; polityka prywatności informuje o tym połączeniu.
+- Pola reklamowe są wyłącznie pustymi placeholderami. Nie wstawiaj kodu AdSense, dopóki nie skonfigurujesz ustawień wydawcy, zaktualizujesz polityki oraz nie wdrożysz odpowiedniego systemu zarządzania zgodami.
+- Dla reklam spersonalizowanych w EOG, Wielkiej Brytanii i Szwajcarii Google wymaga CMP certyfikowanej przez Google i zintegrowanej z IAB TCF. Szczegóły: https://support.google.com/adsense/answer/13554116?hl=pl
+- Ponieważ serwis jest używany także przez nastolatków, przed aktywacją reklam sprawdź ustawienia ochrony małoletnich i zasady Google dotyczące reklam kierowanych do osób niepełnoletnich. Nie zakładaj, że zwykły baner cookies rozwiązuje wszystkie te kwestie.
+- Polityka prywatności i regulamin są roboczymi dokumentami informacyjnymi, a nie indywidualną poradą prawną. Przed monetyzacją warto zweryfikować je z prawnikiem lub specjalistą ochrony danych.
 
-## Przed publikacją
-1. Wybierz domenę i podmień `twoja-domena.pl` w `sitemap.xml` oraz `robots.txt`.
-2. Uzupełnij dane administratora w `polityka-prywatnosci.html`. To obecnie szablon, nie gotowa porada prawna.
-3. Sprawdź wszystkie kalkulatory i treści na urządzeniu mobilnym.
-4. Kalkulator punktów do liceum ma charakter orientacyjny. Zweryfikuj współczynniki i limity z zasadami naboru na dany rok.
-5. Miejsca reklamowe są puste. Po akceptacji przez sieć reklamową dodaj jej kod i wymagany mechanizm zgód/certyfikowane CMP dla użytkowników z EOG. Nie zachęcaj użytkowników do klikania reklam.
-
-## Kalkulator IB MYP
-- Tryb „Mam pojedyncze oceny”: dodajesz dowolną liczbę wyników 0–8 dla kryteriów A, B, C i D; kalkulator liczy średnią każdego kryterium.
-- Tryb „Mam już średnie”: podajesz gotowe średnie 0–8.
-- Suma czterech średnich jest przeliczana bez zaokrąglania: 31–32 → 6; 26–poniżej 31 → 5; 21–poniżej 26 → 4; 16–poniżej 21 → 3; 11–poniżej 16 → 2; 0–poniżej 11 → 1.
-
-## Edycja
-- Wygląd: `assets/style.css`
-- Działanie kalkulatorów: `assets/app.js`
-- Treść i SEO każdej podstrony: odpowiedni plik `.html`
-
-
-## Miejsca reklamowe
-
-W projekcie dodano dodatkowe placeholdery reklamowe (to jeszcze nie są aktywne reklamy):
-
-- strona główna: baner pod nagłówkiem, boczne kolumny na szerokich ekranach, slot między sekcjami oraz baner na dole;
-- każda podstrona kalkulatora: baner nad kalkulatorem, lewy i prawy panel na szerokich ekranach, slot w treści kalkulatora, slot w bocznym panelu i baner na dole;
-- na tabletach i telefonach boczne kolumny są ukrywane, a reklamy treściowe pozostają w układzie jednokolumnowym.
-
-Aby uruchomić reklamy, po uzyskaniu akceptacji sieci reklamowej należy zastąpić zawartość odpowiednich elementów `.ad-slot` kodem reklamowym i dodać wymagany skrypt wydawcy oraz mechanizm zgód (CMP) dla użytkowników z EOG. Nie umieszczaj kodu reklamowego w sposób powodujący przypadkowe kliknięcia ani nie zmieniaj pustych placeholderów w elementy udające przyciski lub nawigację.
+## Pliki
+- `index.html` — strona główna.
+- `assets/style.css` — wygląd.
+- `assets/app.js` — logika kalkulatorów.
+- `polityka-prywatnosci.html` — informacje o prywatności.
+- `regulamin.html` — warunki korzystania z serwisu.
+- `sitemap.xml` i `robots.txt` — podstawowe pliki dla wyszukiwarek.
