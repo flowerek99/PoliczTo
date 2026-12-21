@@ -33,3 +33,14 @@ Możesz wgrać cały folder do repozytorium GitHub i włączyć GitHub Pages (Se
 - Wygląd: `assets/style.css`
 - Działanie kalkulatorów: `assets/app.js`
 - Treść i SEO każdej podstrony: odpowiedni plik `.html`
+
+
+## Miejsca reklamowe
+
+W projekcie dodano dodatkowe placeholdery reklamowe (to jeszcze nie są aktywne reklamy):
+
+- strona główna: baner pod nagłówkiem, boczne kolumny na szerokich ekranach, slot między sekcjami oraz baner na dole;
+- każda podstrona kalkulatora: baner nad kalkulatorem, lewy i prawy panel na szerokich ekranach, slot w treści kalkulatora, slot w bocznym panelu i baner na dole;
+- na tabletach i telefonach boczne kolumny są ukrywane, a reklamy treściowe pozostają w układzie jednokolumnowym.
+
+Aby uruchomić reklamy, po uzyskaniu akceptacji sieci reklamowej należy zastąpić zawartość odpowiednich elementów `.ad-slot` kodem reklamowym i dodać wymagany skrypt wydawcy oraz mechanizm zgód (CMP) dla użytkowników z EOG. Nie umieszczaj kodu reklamowego w sposób powodujący przypadkowe kliknięcia ani nie zmieniaj pustych placeholderów w elementy udające przyciski lub nawigację.
